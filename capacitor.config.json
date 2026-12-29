@@ -1,0 +1,14 @@
+{
+  "appId": "app.nova.social",
+  "appName": "NOVA",
+  "webDir": "dist",
+  "backgroundColor": "#09090B",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "backgroundColor": "#09090B"
+  }
+}

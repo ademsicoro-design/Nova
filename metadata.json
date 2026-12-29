@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix Remix NOVA",
+  "description": "Global social network connecting cultures, communities, creators, and stories across an interactive world map.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
